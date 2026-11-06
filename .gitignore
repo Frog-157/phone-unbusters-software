@@ -1,0 +1,8 @@
+dist/
+output/
+*.sqlite*
+*.db
+*.key
+.env*
+*.user
+
